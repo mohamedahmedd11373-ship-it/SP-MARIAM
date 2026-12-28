@@ -1,0 +1,793 @@
+
+:root {
+    --green: #020a14f6;
+    --dark: #263F33;
+    --sage: #A8B9A3;
+    --cream: #F7F4ED;
+    --white: #FFFFFF;
+    --peach: #E9B99D;
+    --yellow: #E8C77F;
+    --text: #77796F;
+    --light-green: #E9EEE5;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Cairo', sans-serif;
+    background: var(--cream);
+    color: var(--dark);
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.container {
+    width: 88%;
+    max-width: 1250px;
+    margin: auto;
+}
+
+.section-padding {
+    padding: 110px 0;
+}
+
+
+/* HEADER */
+
+.header {
+    background: var(--cream);
+}
+
+.navbar {
+    height: 95px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 23px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    color: var(--green);
+}
+
+.logo span {
+    color: #C68D65;
+}
+
+.logo small {
+    display: block;
+    font-family: 'Cairo', sans-serif;
+    font-size: 8px;
+    letter-spacing: 2px;
+    color: var(--text);
+}
+
+.nav-links {
+    display: flex;
+    gap: 30px;
+}
+
+.nav-links a {
+    font-size: 13px;
+    color: var(--text);
+    transition: .3s;
+}
+
+.nav-links a:hover {
+    color: var(--green);
+}
+
+.nav-button {
+    background: var(--green);
+    color: white;
+    padding: 12px 23px;
+    font-size: 12px;
+    transition: .3s;
+}
+
+.nav-button:hover {
+    background: var(--dark);
+}
+
+
+/* HERO */
+
+.hero {
+    background: var(--cream);
+    padding: 55px 0 25px;
+    overflow: hidden;
+}
+
+.hero-grid {
+    display: grid;
+    grid-template-columns: 1fr .85fr;
+    align-items: center;
+    gap: 80px;
+}
+
+.eyebrow,
+.section-label {
+    font-family: 'Playfair Display', serif;
+    font-size: 11px;
+    letter-spacing: 2px;
+    color: #BD885E;
+}
+
+.hero h1 {
+    font-size: clamp(43px, 5vw, 66px);
+    line-height: 1.65;
+    margin: 25px 0;
+    font-weight: 800;
+    color: var(--dark);
+}
+
+.hero h1 span {
+    color: var(--green);
+    display: block;
+}
+
+.hero-text > p {
+    max-width: 510px;
+    color: var(--text);
+    font-size: 14px;
+    line-height: 2.4;
+}
+
+.hero-buttons {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    margin-top: 35px;
+}
+
+.primary-btn {
+    background: var(--green);
+    color: white;
+    padding: 14px 25px;
+    display: flex;
+    gap: 20px;
+    transition: .3s;
+}
+
+.primary-btn:hover {
+    background: var(--dark);
+    transform: translateY(-4px);
+}
+
+.secondary-btn {
+    font-size: 12px;
+    border-bottom: 1px solid var(--peach);
+    padding-bottom: 7px;
+}
+
+.hero-note {
+    margin-top: 45px;
+    font-size: 12px;
+    color: var(--text);
+}
+
+.hero-note span {
+    color: #C68D65;
+    margin-left: 8px;
+    font-size: 18px;
+}
+
+
+/* HERO PHOTO */
+
+.hero-image {
+    position: relative;
+    padding: 20px;
+}
+
+.main-photo {
+    height: 550px;
+    position: relative;
+    background: var(--sage);
+    padding: 12px;
+    border-radius: 170px 170px 10px 10px;
+}
+
+.main-photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 160px 160px 5px 5px;
+}
+
+.photo-label {
+    position: absolute;
+    bottom: 28px;
+    right: 25px;
+    left: 25px;
+    padding: 16px 20px;
+    background: rgba(38,63,51,.90);
+    color: white;
+}
+
+.photo-label span,
+.photo-label strong,
+.photo-label small {
+    display: block;
+}
+
+.photo-label span {
+    font-size: 9px;
+    letter-spacing: 2px;
+    color: var(--yellow);
+}
+
+.photo-label strong {
+    font-size: 17px;
+}
+
+.photo-label small {
+    font-family: 'Playfair Display', serif;
+    font-size: 10px;
+    color: #DCE3D9;
+}
+
+.floating-shape {
+    position: absolute;
+    font-size: 65px;
+    z-index: 2;
+}
+
+.shape-one {
+    color: var(--peach);
+    top: 0;
+    right: -20px;
+}
+
+.shape-two {
+    color: var(--yellow);
+    bottom: 65px;
+    left: -25px;
+}
+
+.floating-note {
+    position: absolute;
+    bottom: 100px;
+    left: -35px;
+    background: white;
+    padding: 17px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    box-shadow: 0 12px 35px #263f3315;
+}
+
+.floating-note > span {
+    font-size: 28px;
+}
+
+.floating-note strong,
+.floating-note small {
+    display: block;
+}
+
+.floating-note strong {
+    font-size: 12px;
+}
+
+.floating-note small {
+    font-size: 10px;
+    color: var(--text);
+}
+
+.hero-footer {
+    display: flex;
+    justify-content: space-between;
+    border-top: 1px solid #DDDDD2;
+    padding-top: 20px;
+    margin-top: 55px;
+    font-family: 'Playfair Display', serif;
+    font-size: 9px;
+    letter-spacing: 2px;
+    color: var(--text);
+}
+
+
+/* INTRO */
+
+.intro {
+    background: white;
+}
+
+.intro-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 100px;
+}
+
+.intro h2 {
+    font-size: 38px;
+    line-height: 1.9;
+    margin-top: 20px;
+}
+
+.intro h2 span {
+    color: var(--green);
+    display: block;
+}
+
+.intro-description {
+    padding-top: 35px;
+}
+
+.intro-description p {
+    font-size: 14px;
+    color: var(--text);
+    line-height: 2.6;
+    margin-bottom: 18px;
+}
+
+.intro-description strong {
+    color: var(--green);
+}
+
+.underlined-link {
+    display: inline-block;
+    color: var(--green);
+    border-bottom: 1px solid var(--peach);
+    padding-bottom: 5px;
+    margin-top: 10px;
+    font-size: 13px;
+}
+
+
+/* ACTIVITIES */
+
+.activities {
+    background: var(--light-green);
+}
+
+.section-heading {
+    display: flex;
+    align-items: end;
+    justify-content: space-between;
+    gap: 30px;
+    margin-bottom: 45px;
+}
+
+.section-heading h2,
+.learning-title h2 {
+    font-size: 35px;
+    margin-top: 15px;
+}
+
+.section-heading > p {
+    max-width: 330px;
+    color: var(--text);
+    font-size: 13px;
+    line-height: 2.2;
+}
+
+.activities-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.activity-card {
+    background: white;
+    transition: .4s;
+}
+
+.activity-card:hover {
+    transform: translateY(-8px);
+}
+
+.activity-image {
+    height: 250px;
+    position: relative;
+    overflow: hidden;
+    background: #E7DDCE;
+}
+
+.activity-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: .5s;
+}
+
+.activity-card:hover .activity-image img {
+    transform: scale(1.05);
+}
+
+.activity-image > span {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    background: white;
+    padding: 6px 12px;
+    font-family: 'Playfair Display', serif;
+    font-size: 12px;
+}
+
+.activity-content {
+    padding: 25px;
+}
+
+.activity-content small {
+    color: #BC885D;
+    font-family: 'Playfair Display', serif;
+    letter-spacing: 2px;
+    font-size: 10px;
+}
+
+.activity-content h3 {
+    font-size: 20px;
+    margin: 10px 0;
+}
+
+.activity-content p {
+    font-size: 12px;
+    color: var(--text);
+    line-height: 2.2;
+}
+
+
+/* LEARNING */
+
+.learning {
+    background: var(--cream);
+}
+
+.learning-title {
+    text-align: center;
+    margin-bottom: 55px;
+}
+
+.learning-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+}
+
+.learning-item {
+    text-align: center;
+    padding: 35px 20px;
+    background: white;
+    border-bottom: 3px solid transparent;
+    transition: .3s;
+}
+
+.learning-item:hover {
+    border-color: var(--peach);
+    transform: translateY(-5px);
+}
+
+.learning-item > span {
+    font-size: 38px;
+}
+
+.learning-item h3 {
+    font-size: 16px;
+    margin: 15px 0 10px;
+}
+
+.learning-item p {
+    font-size: 12px;
+    line-height: 2;
+    color: var(--text);
+}
+
+
+/* PHILOSOPHY */
+
+.philosophy {
+    background: var(--green);
+    color: white;
+    text-align: center;
+}
+
+.philosophy .section-label {
+    color: var(--yellow);
+}
+
+.big-flower {
+    font-size: 75px;
+    color: var(--peach);
+    margin: 20px 0;
+}
+
+.philosophy h2 {
+    font-size: clamp(27px, 4vw, 43px);
+    line-height: 2;
+    max-width: 850px;
+    margin: auto;
+}
+
+.philosophy p {
+    margin-top: 35px;
+    font-family: 'Playfair Display', serif;
+    font-size: 10px;
+    letter-spacing: 3px;
+    color: #E1E9DC;
+}
+
+
+/* CONTACT */
+
+.contact {
+    background: var(--cream);
+}
+
+.contact-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 100px;
+    align-items: center;
+}
+
+.contact h2 {
+    font-size: 40px;
+    line-height: 1.8;
+    margin: 20px 0;
+}
+
+.contact h2 span {
+    display: block;
+    color: var(--green);
+}
+
+.contact-text > p {
+    font-size: 13px;
+    color: var(--text);
+    line-height: 2.3;
+    max-width: 430px;
+}
+
+.contact-links {
+    border-top: 1px solid #DAD9CE;
+}
+
+.contact-link {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    padding: 23px 0;
+    border-bottom: 1px solid #DAD9CE;
+    transition: .3s;
+}
+
+.contact-link:hover {
+    padding-right: 10px;
+}
+
+.contact-icon {
+    width: 48px;
+    height: 48px;
+    display: grid;
+    place-items: center;
+    background: var(--light-green);
+    font-size: 22px;
+}
+
+.contact-link div {
+    flex: 1;
+}
+
+.contact-link small,
+.contact-link strong {
+    display: block;
+}
+
+.contact-link small {
+    font-family: 'Playfair Display', serif;
+    font-size: 9px;
+    letter-spacing: 2px;
+    color: #BC885D;
+}
+
+.contact-link strong {
+    font-size: 14px;
+}
+
+
+/* FOOTER */
+
+.footer {
+    background: var(--dark);
+    color: white;
+    padding: 30px 0;
+}
+
+.footer-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.footer-logo {
+    color: white;
+}
+
+.footer-content p {
+    font-size: 12px;
+    color: #D0DBCF;
+}
+
+.footer-content > small {
+    font-family: 'Playfair Display', serif;
+    font-size: 9px;
+    letter-spacing: 1px;
+    color: var(--sage);
+}
+
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 900px) {
+
+    .nav-links {
+        gap: 13px;
+    }
+
+    .hero-grid {
+        gap: 35px;
+    }
+
+    .learning-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .intro-grid,
+    .contact-grid {
+        gap: 45px;
+    }
+}
+
+@media (max-width: 650px) {
+
+    .container {
+        width: 90%;
+    }
+
+    .section-padding {
+        padding: 75px 0;
+    }
+
+    .navbar {
+        height: 80px;
+    }
+
+    .nav-links {
+        display: none;
+    }
+
+    .nav-button {
+        font-size: 11px;
+        padding: 9px 14px;
+    }
+
+    .logo {
+        font-size: 19px;
+    }
+
+    .hero {
+        padding-top: 30px;
+    }
+
+    .hero-grid {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .hero-text {
+        text-align: center;
+    }
+
+    .hero h1 {
+        font-size: 39px;
+    }
+
+    .hero-text > p {
+        font-size: 13px;
+        margin: auto;
+    }
+
+    .hero-buttons {
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    .hero-note {
+        margin-top: 25px;
+    }
+
+    .hero-image {
+        width: 90%;
+        margin: auto;
+    }
+
+    .main-photo {
+        height: 410px;
+    }
+
+    .floating-note {
+        left: -20px;
+        bottom: 65px;
+    }
+
+    .hero-footer {
+        font-size: 7px;
+        margin-top: 35px;
+    }
+
+    .intro-grid,
+    .contact-grid {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .intro h2,
+    .contact h2 {
+        font-size: 30px;
+    }
+
+    .intro-description {
+        padding-top: 0;
+    }
+
+    .section-heading {
+        display: block;
+    }
+
+    .section-heading h2,
+    .learning-title h2 {
+        font-size: 27px;
+    }
+
+    .section-heading > p {
+        margin-top: 15px;
+    }
+
+    .activities-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .activity-image {
+        height: 260px;
+    }
+
+    .learning-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 10px;
+    }
+
+    .learning-item {
+        padding: 25px 10px;
+    }
+
+    .learning-item h3 {
+        font-size: 13px;
+    }
+
+    .philosophy h2 {
+        font-size: 26px;
+    }
+
+    .footer-content {
+        flex-direction: column;
+        text-align: center;
+    }
+}
